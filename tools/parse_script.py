@@ -52,9 +52,9 @@ EXPRESSIONS = {
 CHAPTER_BG = {1: "restaurant", 2: "restaurant", 3: "restaurant", 4: "door", 5: "market", 6: "tree", 7: "tree"}
 CN_NUM = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
 # BGM 提示文字 → assets/audio/<檔名>.mp3（依關鍵字，先比對到的優先）
-BGM_KEYWORDS = [("爵士", "jazz"), ("心跳", "heartbeat"), ("吉他", "guitar"), ("鋼琴", "piano"), ("聖誕歌", "christmas")]
+BGM_KEYWORDS = [("爵士", "jazz"), ("心跳", "heartbeat"), ("吉他", "guitar"), ("鋼琴", "piano"), ("聖誕歌", "christmas"), ("反派", "villain")]
 # BGM 提示裡的演出變化：遠處 → 悶悶的小聲；淡入 → 慢慢淡入
-BGM_VARIANTS = [("遠處", "distant"), ("淡入", "fadein")]
+BGM_VARIANTS = [("遠處", "distant"), ("淡入", "fadein"), ("加快", "fast")]
 
 # 依台詞內容觸發的演出（each=False 代表只觸發第一次出現的那句）
 LINE_FX = [
@@ -174,6 +174,14 @@ class Parser:
                             "text": text.strip().rstrip("。") + "……", "inner": True,
                             "fx": ["snow"], "ln": ln}
                 return {"t": "fx", "name": name, "text": text, "ln": ln}
+        # 劇本中途換 BGM：【音效】BGM：<曲名關鍵字>（變化）；停止：【音效】BGM …停止（含「瞬間」就立刻切斷）
+        if "BGM" in text:
+            bgm = bgm_of(text)
+            if bgm:
+                var = next((v for kw, v in BGM_VARIANTS if kw in text), "")
+                return {"t": "fx", "name": "bgm", "bgm": bgm, "bgmVar": var, "text": text, "ln": ln}
+            if "停止" in text or "淡出" in text:
+                return {"t": "fx", "name": "bgm", "bgm": None, "cut": "瞬間" in text, "text": text, "ln": ln}
         self.warnings.append(f"第 {ln} 行：【{kind}】{text} 沒有對應的演出，已略過")
         return {}
 

@@ -146,7 +146,8 @@
     },
     // 有 assets/audio/<name>.mp3 就播檔案，沒有就用 WebAudio 即時合成（Music）
     async bgm(name, variant = '') {
-      const key = name ? `${name}:${variant}` : null;
+      // 「淡入」只影響開始的方式：同一首已經在播就不重來（例：第六幕結尾淡入鋼琴 → 第七幕鋼琴）
+      const key = name ? `${name}:${variant === 'fadein' ? '' : variant}` : null;
       if (key === this.bgmKey) return;
       this.stopBgm(700);
       this.bgmKey = key;
@@ -157,6 +158,7 @@
       if (set.has(`${name}.mp3`)) {
         const a = new Audio(`assets/audio/${name}.mp3`);
         a.loop = true; a.volume = 0; a.muted = this.muted;
+        if (variant === 'fast') a.playbackRate = 1.2;
         this.bgmEl = a;
         const vol = variant === 'distant' ? 0.25 : 0.55;
         a.play().then(() => this.fadeVol(a, vol, variant === 'fadein' ? 3500 : 900)).catch(() => {});
@@ -397,6 +399,30 @@
       f.connect(gainEnv(c, t, v, .015, .0001, .07, t + .07, .02, o));
       noise(c, t, .1, f);
     },
+    sleaze(c, o, t, m, d, v) {           // 猥瑣的薩克斯風：從下方滑上來、拖長的顫音、哇音
+      const f = mtof(m), hold = Math.max(d, .12), end = t + hold + .4;
+      const g = gainEnv(c, t, v, .035, v * .75, .25, t + hold, .07, o);
+      const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 4;
+      lp.frequency.setValueAtTime(f * 1.5, t);
+      lp.frequency.linearRampToValueAtTime(f * 4.5, t + .08);
+      lp.frequency.setTargetAtTime(f * 2.6, t + .1, .15);
+      lp.connect(g);
+      const vib = c.createGain();                      // 顫音晚一點才出現，聽起來比較「黏」
+      vib.gain.setValueAtTime(0, t); vib.gain.linearRampToValueAtTime(0, t + .18); vib.gain.linearRampToValueAtTime(f * .018, t + .45);
+      const lfo = c.createOscillator(); lfo.frequency.value = 5.6; lfo.connect(vib); lfo.start(t); lfo.stop(end);
+      [['sawtooth', 0, 1], ['square', -7, .45]].forEach(([type, det, a]) => {
+        const og = c.createGain(); og.gain.value = a; og.connect(lp);
+        const os = osc(c, type, f, t, end, og, det);
+        os.frequency.setValueAtTime(f * .9, t);        // 滑音：從大約一個半音下方挑上來
+        os.frequency.exponentialRampToValueAtTime(f, t + .1);
+        vib.connect(os.frequency);
+      });
+    },
+    snap(c, o, t, m, d, v) {             // 彈指
+      const f = c.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 2100; f.Q.value = 2.5;
+      f.connect(gainEnv(c, t, v, .001, .0001, .045, t + .045, .01, o));
+      noise(c, t, .06, f);
+    },
     sleigh(c, o, t, m, d, v) {           // 雪橇鈴
       for (let k = 0; k < 3; k++) {
         const f = c.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 9000 + k * 900; f.Q.value = 6;
@@ -509,6 +535,33 @@
         melody(E, o, mel[b], 'bell', .2, n => n % 4 !== 3);
       }),
     }),
+    // 第六幕・噁女亘登場：猥瑣又滑稽（D 小調，低音半音一路往下爬，薩克斯風滑音＋彈指）
+    villain: () => ({
+      bpm: 100, vol: 1.05,
+      events: bars(8, (b, o, E) => {
+        const roots = [38, 37, 36, 35, 34, 33, 34, 33];
+        const r = roots[b], next = roots[(b + 1) % 8];
+        [[0, r, .45, .5], [1, r + 7, .3, .32], [2, r, .45, .45], [3, r + 7, .3, .32], [3.67, next + 1, .25, .3]]
+          .forEach(([x, m, d, v]) => E.push({ b: o + x, i: 'bass', m, d, v }));
+        const chord = [[50, 53, 57], [49, 53, 57], [48, 53, 57], [47, 53, 57], [46, 50, 53], [45, 49, 52], [46, 50, 53], [45, 49, 55]][b];
+        [1, 3].forEach(x => chord.forEach(m => E.push({ b: o + x, i: 'pluck', m, d: .12, v: .05 })));
+        [1, 3].forEach(x => E.push({ b: o + x, i: 'snap', v: .16 }));
+        [0, 2].forEach(x => E.push({ b: o + x, i: 'kick', v: .22 }));
+        [.67, 1.67, 2.67, 3.67].forEach(x => E.push({ b: o + x, i: 'hat', v: .035 }));
+        const mel = [
+          [[1.67, 65, .3], [2, 64, .3], [2.67, 65, .3], [3, 69, 1.3]],
+          [[.67, 68, .3], [1, 69, .6], [1.67, 65, .3], [2, 62, 1.6]],
+          [[1.67, 65, .3], [2, 64, .3], [2.67, 65, .3], [3, 69, 1]],
+          [[0, 72, .3], [.67, 71, .3], [1, 70, .3], [1.67, 69, .3], [2, 68, .3], [2.67, 69, 1.2]],
+          [[.67, 70, .3], [1, 74, .6], [1.67, 73, .3], [2, 74, 1.6]],
+          [[.67, 73, .3], [1, 72, .3], [1.67, 71, .3], [2, 70, .3], [2.67, 69, 1.2]],
+          [[.67, 70, .3], [1, 69, .3], [1.67, 67, .3], [2, 65, .6], [2.67, 64, .3], [3, 65, .6]],
+          [[0, 61, .6], [1, 64, .6], [2, 67, .3], [2.67, 70, .3], [3, 69, .9]],
+        ];
+        melody(E, o, mel[b], 'sleaze', .13);
+        if (b === 1 || b === 4) [[3.5, 86], [3.75, 86]].forEach(([x, m]) => E.push({ b: o + x, i: 'bell', m, d: .2, v: .05 }));  // 眨眼的「叮叮」
+      }),
+    }),
     // 第六、七幕：抒情鋼琴（C 大調）
     piano: () => ({
       bpm: 66, vol: 2.6,
@@ -568,7 +621,8 @@
     const rv = makeReverb(c);
     out.connect(lp).connect(bus);
     out.connect(send).connect(rv).connect(bus);
-    return { c, track, out, lp, spb: 60 / track.bpm, start: startAt + .05, i: 0, n: 0, alive: true, timer: 0 };
+    const bpm = track.bpm * (variant === 'fast' ? 1.3 : 1);   // 加快：惱羞成怒時
+    return { c, track, out, lp, spb: 60 / bpm, start: startAt + .05, i: 0, n: 0, alive: true, timer: 0 };
   }
 
   function schedulePlayer(p, until) {
@@ -666,6 +720,7 @@
       }
       case 'fx':
         if (node.name === 'bgmStop') { s.bgm = null; s.dim = true; }
+        if (node.name === 'bgm') { s.bgm = node.bgm || null; s.bgmVar = node.bgmVar || ''; }
         if (node.name === 'throw') { s.stage = s.stage.filter(w => w !== 'villain'); s.dim = false; s.speaker = null; }
         if (node.name === 'kissCG') {
           s.stage = ['lingling', 'yurou'];
@@ -1333,6 +1388,11 @@
 
   async function doFx(node, id) {
     switch (node.name) {
+      case 'bgm':                                  // 劇本中途切換／停止 BGM
+        applyLogic(node, st);
+        if (node.bgm) Sound.bgm(node.bgm, node.bgmVar || '');
+        else Sound.stopBgm(node.cut ? 60 : 1200);
+        break;
       case 'bgmStop':
         Sound.stopBgm(0);
         applyLogic(node, st);

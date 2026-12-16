@@ -1473,13 +1473,21 @@ window.STORY = {
    "ln": 322
   },
   {
+   "t": "fx",
+   "name": "bgm",
+   "bgm": "villain",
+   "bgmVar": "",
+   "text": "BGM：猥瑣又滑稽的反派配樂",
+   "ln": 324
+  },
+  {
    "t": "say",
    "who": "villain",
    "name": "噁女亘",
    "expr": "creepy",
    "text": "妹妹一個人嗎？抱著娃娃好可愛喔～姐姐在旁邊觀察你很久了喔。",
    "inner": false,
-   "ln": 324
+   "ln": 326
   },
   {
    "t": "say",
@@ -1488,7 +1496,7 @@ window.STORY = {
    "expr": "scared",
    "text": "我、我不是一個人……",
    "inner": false,
-   "ln": 326
+   "ln": 328
   },
   {
    "t": "say",
@@ -1497,7 +1505,7 @@ window.STORY = {
    "expr": "creepy",
    "text": "哎唷，連聲音都好甜！讓姐姐聞聞看，你是不是也是甜的～嘶——",
    "inner": false,
-   "ln": 328
+   "ln": 330
   },
   {
    "t": "say",
@@ -1506,7 +1514,7 @@ window.STORY = {
    "expr": "smug",
    "text": "走嘛走嘛，姐姐家有暖爐、有被窩，今晚陪姐姐一起過聖誕節嘛～嘿嘿嘿。",
    "inner": false,
-   "ln": 330
+   "ln": 332
   },
   {
    "t": "say",
@@ -1515,7 +1523,7 @@ window.STORY = {
    "expr": null,
    "text": "她一把抓住我的手腕，用力把我往人群外拉。",
    "inner": true,
-   "ln": 332
+   "ln": 334
   },
   {
    "t": "say",
@@ -1524,7 +1532,7 @@ window.STORY = {
    "expr": "scared",
    "text": "放開我！",
    "inner": false,
-   "ln": 334
+   "ln": 336
   },
   {
    "t": "choice",
@@ -1535,16 +1543,16 @@ window.STORY = {
      "key": "A",
      "text": "掙脫她的手，抱緊信天翁躲到玲玲身後",
      "score": 2,
-     "to": 170
+     "to": 171
     },
     {
      "key": "B",
      "text": "大聲說：「我不認識你！請你走開！」",
      "score": 1,
-     "to": 173
+     "to": 174
     }
    ],
-   "ln": 336
+   "ln": 338
   },
   {
    "t": "say",
@@ -1553,7 +1561,7 @@ window.STORY = {
    "expr": null,
    "text": "我用力甩開她，躲到玲玲背後。玲玲的背，好可靠。",
    "inner": true,
-   "ln": 339
+   "ln": 341
   },
   {
    "t": "say",
@@ -1562,11 +1570,11 @@ window.STORY = {
    "expr": "smug",
    "text": "躲什麼嘛～姐姐又不會吃了你～",
    "inner": false,
-   "ln": 340
+   "ln": 342
   },
   {
    "t": "goto",
-   "to": 176
+   "to": 177
   },
   {
    "t": "say",
@@ -1575,7 +1583,7 @@ window.STORY = {
    "expr": "smug",
    "text": "生氣的樣子也好可愛～姐姐更喜歡了！",
    "inner": false,
-   "ln": 342
+   "ln": 344
   },
   {
    "t": "say",
@@ -1584,11 +1592,11 @@ window.STORY = {
    "expr": null,
    "text": "她又伸手過來，這次想抓我的肩膀——",
    "inner": true,
-   "ln": 343
+   "ln": 345
   },
   {
    "t": "goto",
-   "to": 176
+   "to": 177
   },
   {
    "t": "say",
@@ -1597,7 +1605,7 @@ window.STORY = {
    "expr": "fierce",
    "text": "手，拿開。",
    "inner": false,
-   "ln": 347
+   "ln": 349
   },
   {
    "t": "say",
@@ -1606,7 +1614,7 @@ window.STORY = {
    "expr": null,
    "text": "玲玲的聲音，比我在餐廳聽到的還要冷一百倍。",
    "inner": true,
-   "ln": 349
+   "ln": 351
   },
   {
    "t": "say",
@@ -1615,7 +1623,7 @@ window.STORY = {
    "expr": "smug",
    "text": "你誰啊？想一起來嗎？姐姐兩個都可以喔～",
    "inner": false,
-   "ln": 351
+   "ln": 353
   },
   {
    "t": "say",
@@ -1624,13 +1632,21 @@ window.STORY = {
    "expr": null,
    "text": "下一秒，玲玲扣住她的手臂，一個轉身——",
    "inner": true,
-   "ln": 353
+   "ln": 355
   },
   {
    "t": "fx",
    "name": "throw",
    "text": "畫面震動｜音效：碰！",
-   "ln": 355
+   "ln": 357
+  },
+  {
+   "t": "fx",
+   "name": "bgm",
+   "bgm": null,
+   "cut": true,
+   "text": "BGM 隨著摔落聲瞬間停止",
+   "ln": 359
   },
   {
    "t": "say",
@@ -1639,7 +1655,7 @@ window.STORY = {
    "expr": null,
    "text": "過肩摔！噁女亘整個人被摔在地上，周圍的人全都看傻了。",
    "inner": true,
-   "ln": 357
+   "ln": 361
   },
   {
    "t": "say",
@@ -1651,7 +1667,7 @@ window.STORY = {
    "fx": [
     "focusLines"
    ],
-   "ln": 359
+   "ln": 363
   },
   {
    "t": "say",
@@ -1660,7 +1676,7 @@ window.STORY = {
    "expr": null,
    "text": "……「我的女人」？",
    "inner": true,
-   "ln": 361
+   "ln": 365
   },
   {
    "t": "say",
@@ -1669,7 +1685,15 @@ window.STORY = {
    "expr": null,
    "text": "心跳聲大到我以為整個廣場都聽得見。",
    "inner": true,
-   "ln": 363
+   "ln": 367
+  },
+  {
+   "t": "fx",
+   "name": "bgm",
+   "bgm": "villain",
+   "bgmVar": "fast",
+   "text": "BGM：反派配樂再次響起（加快，慌亂又滑稽）",
+   "ln": 369
   },
   {
    "t": "say",
@@ -1678,7 +1702,7 @@ window.STORY = {
    "expr": "rage",
    "text": "痛痛痛……你、你們這些女人怎麼這麼不知好歹！",
    "inner": false,
-   "ln": 365
+   "ln": 371
   },
   {
    "t": "say",
@@ -1687,7 +1711,7 @@ window.STORY = {
    "expr": "rage",
    "text": "我隨便搭訕都有人理我好不好！是你們沒眼光！",
    "inner": false,
-   "ln": 367
+   "ln": 373
   },
   {
    "t": "say",
@@ -1696,7 +1720,7 @@ window.STORY = {
    "expr": "rage",
    "text": "哼！抱個醜鳥娃娃還裝清純，我才看不上咧！我去找下一個！",
    "inner": false,
-   "ln": 369
+   "ln": 375
   },
   {
    "t": "say",
@@ -1705,7 +1729,7 @@ window.STORY = {
    "expr": null,
    "text": "……要不要報警啊？",
    "inner": false,
-   "ln": 371
+   "ln": 377
   },
   {
    "t": "say",
@@ -1714,7 +1738,7 @@ window.STORY = {
    "expr": "rage",
    "text": "看什麼看！沒看過美女跌倒喔！",
    "inner": false,
-   "ln": 373
+   "ln": 379
   },
   {
    "t": "say",
@@ -1726,7 +1750,15 @@ window.STORY = {
    "fx": [
     "villainExit"
    ],
-   "ln": 375
+   "ln": 381
+  },
+  {
+   "t": "fx",
+   "name": "bgm",
+   "bgm": "piano",
+   "bgmVar": "fadein",
+   "text": "BGM：抒情鋼琴（淡入）",
+   "ln": 383
   },
   {
    "t": "say",
@@ -1735,7 +1767,7 @@ window.STORY = {
    "expr": "gentle",
    "text": "語柔，你還好嗎？有沒有受傷？",
    "inner": false,
-   "ln": 377
+   "ln": 385
   },
   {
    "t": "say",
@@ -1744,7 +1776,7 @@ window.STORY = {
    "expr": "moved",
    "text": "我沒事……玲玲，你好帥。",
    "inner": false,
-   "ln": 379
+   "ln": 387
   },
   {
    "t": "say",
@@ -1753,14 +1785,14 @@ window.STORY = {
    "expr": "shy",
    "text": "……柔道社。練了八年。",
    "inner": false,
-   "ln": 381
+   "ln": 389
   },
   {
    "t": "chapter",
    "n": 7,
    "title": "第七幕：告白與初雪",
    "bg": "tree",
-   "ln": 383
+   "ln": 391
   },
   {
    "t": "scene",
@@ -1769,7 +1801,7 @@ window.STORY = {
    "bgm": "piano",
    "bgmVar": "",
    "bgmText": "抒情鋼琴重新響起",
-   "ln": 385
+   "ln": 393
   },
   {
    "t": "say",
@@ -1778,7 +1810,7 @@ window.STORY = {
    "expr": null,
    "text": "圍觀的人群慢慢散去，聖誕樹的燈光又溫柔地亮了起來。",
    "inner": true,
-   "ln": 387
+   "ln": 395
   },
   {
    "t": "say",
@@ -1787,7 +1819,7 @@ window.STORY = {
    "expr": null,
    "text": "剛才的話，被打斷了。",
    "inner": false,
-   "ln": 389
+   "ln": 397
   },
   {
    "t": "say",
@@ -1796,7 +1828,7 @@ window.STORY = {
    "expr": "shy",
    "text": "我重新說一次。",
    "inner": false,
-   "ln": 391
+   "ln": 399
   },
   {
    "t": "say",
@@ -1805,7 +1837,7 @@ window.STORY = {
    "expr": null,
    "text": "她深吸一口氣，握住我的雙手。",
    "inner": true,
-   "ln": 393
+   "ln": 401
   },
   {
    "t": "say",
@@ -1814,7 +1846,7 @@ window.STORY = {
    "expr": "gentle",
    "text": "我以前覺得，吃飯只是為了活下去。",
    "inner": false,
-   "ln": 395
+   "ln": 403
   },
   {
    "t": "say",
@@ -1823,7 +1855,7 @@ window.STORY = {
    "expr": "gentle",
    "text": "可是今天看你吃東西的樣子，我第一次覺得，原來一頓飯可以這麼幸福。",
    "inner": false,
-   "ln": 397
+   "ln": 405
   },
   {
    "t": "say",
@@ -1832,7 +1864,7 @@ window.STORY = {
    "expr": "gentle",
    "text": "我對所有人都很冷，因為我一直不知道，要把笑容留給誰。",
    "inner": false,
-   "ln": 399
+   "ln": 407
   },
   {
    "t": "say",
@@ -1841,7 +1873,7 @@ window.STORY = {
    "expr": "smile",
    "text": "現在我知道了。",
    "inner": false,
-   "ln": 401
+   "ln": 409
   },
   {
    "t": "say",
@@ -1850,7 +1882,7 @@ window.STORY = {
    "expr": "gentle",
    "text": "語柔，我想把以後的每一個早晨都給你。",
    "inner": false,
-   "ln": 403
+   "ln": 411
   },
   {
    "t": "say",
@@ -1859,7 +1891,7 @@ window.STORY = {
    "expr": "gentle",
    "text": "每天早上幫你做滿福堡，夾一顆剛剛好的醣心水煮蛋，淋上滿滿的明太子醬。",
    "inner": false,
-   "ln": 405
+   "ln": 413
   },
   {
    "t": "say",
@@ -1868,7 +1900,7 @@ window.STORY = {
    "expr": "gentle",
    "text": "你負責吃得很開心，我負責看著你笑。一輩子都這樣。",
    "inner": false,
-   "ln": 407
+   "ln": 415
   },
   {
    "t": "say",
@@ -1877,7 +1909,7 @@ window.STORY = {
    "expr": "gentle",
    "text": "我喜歡你。跟我在一起，好嗎？",
    "inner": false,
-   "ln": 409
+   "ln": 417
   },
   {
    "t": "say",
@@ -1886,7 +1918,7 @@ window.STORY = {
    "expr": null,
    "text": "眼淚不知道什麼時候掉了下來。",
    "inner": true,
-   "ln": 411
+   "ln": 419
   },
   {
    "t": "choice",
@@ -1897,16 +1929,16 @@ window.STORY = {
      "key": "A",
      "text": "「我願意。」",
      "score": 2,
-     "to": 210
+     "to": 214
     },
     {
      "key": "B",
      "text": "「笨蛋，我早就在等你這句話了。」",
      "score": 2,
-     "to": 213
+     "to": 217
     }
    ],
-   "ln": 413
+   "ln": 421
   },
   {
    "t": "say",
@@ -1915,7 +1947,7 @@ window.STORY = {
    "expr": "smile",
    "text": "……謝謝你。",
    "inner": false,
-   "ln": 416
+   "ln": 424
   },
   {
    "t": "say",
@@ -1924,11 +1956,11 @@ window.STORY = {
    "expr": null,
    "text": "她笑了，是我今天看過最好看的一次。",
    "inner": true,
-   "ln": 417
+   "ln": 425
   },
   {
    "t": "goto",
-   "to": 217
+   "to": 221
   },
   {
    "t": "say",
@@ -1937,7 +1969,7 @@ window.STORY = {
    "expr": "surprised",
    "text": "早就？",
    "inner": false,
-   "ln": 419
+   "ln": 427
   },
   {
    "t": "say",
@@ -1946,7 +1978,7 @@ window.STORY = {
    "expr": "shy",
    "text": "從你問我是不是懷了你的孩子開始。",
    "inner": false,
-   "ln": 420
+   "ln": 428
   },
   {
    "t": "say",
@@ -1955,11 +1987,11 @@ window.STORY = {
    "expr": "shy",
    "text": "……那句話，我在心裡練習了很久。",
    "inner": false,
-   "ln": 421
+   "ln": 429
   },
   {
    "t": "goto",
-   "to": 217
+   "to": 221
   },
   {
    "t": "say",
@@ -1968,7 +2000,7 @@ window.STORY = {
    "expr": null,
    "text": "玲玲輕輕捧起我的臉。",
    "inner": true,
-   "ln": 425
+   "ln": 433
   },
   {
    "t": "say",
@@ -1977,13 +2009,13 @@ window.STORY = {
    "expr": null,
    "text": "她越靠越近，近到我能看見她睫毛上反射的燈光。",
    "inner": true,
-   "ln": 427
+   "ln": 435
   },
   {
    "t": "fx",
    "name": "kissCG",
    "text": "畫面淡白，接親吻 CG",
-   "ln": 429
+   "ln": 437
   },
   {
    "t": "say",
@@ -1992,7 +2024,7 @@ window.STORY = {
    "expr": null,
    "text": "她吻了我。很輕、很溫柔，帶著一點熱可可的甜味。",
    "inner": true,
-   "ln": 431
+   "ln": 439
   },
   {
    "t": "say",
@@ -2004,7 +2036,7 @@ window.STORY = {
    "fx": [
     "snow"
    ],
-   "ln": 433
+   "ln": 441
   },
   {
    "t": "say",
@@ -2016,7 +2048,7 @@ window.STORY = {
    "fx": [
     "cgEnd"
    ],
-   "ln": 435
+   "ln": 443
   },
   {
    "t": "say",
@@ -2025,7 +2057,7 @@ window.STORY = {
    "expr": "smile",
    "text": "嗯。今年的第一場雪。",
    "inner": false,
-   "ln": 437
+   "ln": 445
   },
   {
    "t": "say",
@@ -2034,7 +2066,7 @@ window.STORY = {
    "expr": null,
    "text": "雪花落在聖誕樹上，落在信天翁娃娃上，落在我們十指緊扣的手上。",
    "inner": true,
-   "ln": 439
+   "ln": 447
   },
   {
    "t": "say",
@@ -2043,7 +2075,7 @@ window.STORY = {
    "expr": null,
    "text": "聖誕歌又響了起來，整個市集亮晶晶的，像一個不會醒的夢。",
    "inner": true,
-   "ln": 441
+   "ln": 449
   },
   {
    "t": "say",
@@ -2052,7 +2084,7 @@ window.STORY = {
    "expr": "happy",
    "text": "玲玲，明天早上……",
    "inner": false,
-   "ln": 443
+   "ln": 451
   },
   {
    "t": "say",
@@ -2061,7 +2093,7 @@ window.STORY = {
    "expr": "smile",
    "text": "滿福堡、水煮蛋、明太子醬。我記住了。",
    "inner": false,
-   "ln": 445
+   "ln": 453
   },
   {
    "t": "end"
@@ -2078,7 +2110,7 @@ window.STORY = {
    "expr": "shy",
    "text": "其實……在餐廳看到你的第一眼，我就決定了。",
    "inner": false,
-   "ln": 459
+   "ln": 467
   },
   {
    "min": 14,
@@ -2090,7 +2122,7 @@ window.STORY = {
    "expr": "smile",
    "text": "明年聖誕節，我們再來這棵樹下。",
    "inner": false,
-   "ln": 460
+   "ln": 468
   },
   {
    "min": 11,
@@ -2102,7 +2134,7 @@ window.STORY = {
    "expr": null,
    "text": "今天吃了好多好吃的，不過最甜的，還是玲玲。",
    "inner": true,
-   "ln": 461
+   "ln": 469
   }
  ],
  "chapters": [
@@ -2139,12 +2171,12 @@ window.STORY = {
   {
    "n": 7,
    "title": "第七幕：告白與初雪",
-   "at": 194
+   "at": 198
   }
  ],
  "marks": {
-  "kiss": 219,
-  "end": 228
+  "kiss": 223,
+  "end": 232
  },
  "scoreMax": 20,
  "scoreMin": 11,

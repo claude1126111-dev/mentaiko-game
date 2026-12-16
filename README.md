@@ -23,4 +23,4 @@ python -m http.server 8765 --bind 127.0.0.1
 | `tools/audio_manifest.py` | 放了 BGM mp3 之後執行，更新 `assets/audio/index.json` |
 | `tools/screenshots.py` | 用無頭 Edge 自動玩完並截圖、檢查 console 錯誤 |
 
-BGM：沒有 mp3 時會用 WebAudio 即時合成五首原創配樂，詳見 `assets/audio/README.txt`。
+BGM：沒有 mp3 時會用 WebAudio 即時合成六首原創配樂，詳見 `assets/audio/README.txt`。

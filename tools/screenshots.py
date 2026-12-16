@@ -105,6 +105,8 @@ class CDP:
 
 HELPERS = r"""
 window.__sleep = ms => new Promise(r => setTimeout(r, ms));
+// 用台詞內容找節點編號（劇本增刪後不用改測試）
+window.__at = (frag, off = 0) => { const i = __mentaiko.nodes.findIndex(n => (n.text || '').includes(frag)); if (i < 0) throw new Error('找不到：' + frag); return i + off; };
 window.__ready = () => document.querySelector('#dialog').classList.contains('ready');
 window.__go = async (pos, score = null, ms = 1500, policy = null) => {
   __mentaiko.policy(policy);
@@ -216,15 +218,15 @@ def main() -> int:
         for name, js, extra in [
             ("04_第四幕", "__go(99, null, 2600)", 0.4),
             ("05_第五幕_十指緊扣", "__go(127, null, 2600)", 1.2),
-            ("06_第六幕_剪影登場", "__go(160, null, 2600)", 0.4),
-            ("06b_第六幕", "__go(166, null, 2600)", 0.4),
-            ("07_第七幕", "__go(207, null, 2600)", 0.4),
+            ("06_第六幕_剪影登場", "__go(__at('嘿嘿嘿～妹妹～'), null, 2600)", 0.4),
+            ("06b_第六幕", "__go(__at('走嘛走嘛'), null, 2600)", 0.4),
+            ("07_第七幕", "__go(__at('我喜歡你'), null, 2600)", 0.4),
         ]:
             c.js(js); c.pump(extra); c.shot(name)
 
         # 過肩摔：在動畫進行中凍結畫面
-        c.js("__mentaiko.jump(180)"); c.pump(0.14); c.js("__freeze()"); c.shot("08_過肩摔"); c.js("__unfreeze()")
-        c.js("__go(182, null, 2000)"); c.pump(0.3); c.shot("08b_誰准你動我的女人")
+        c.js("__mentaiko.jump(__at('畫面震動'))"); c.pump(0.14); c.js("__freeze()"); c.shot("08_過肩摔"); c.js("__unfreeze()")
+        c.js("__go(__at('誰准你動我的女人'), null, 2000)"); c.pump(0.3); c.shot("08b_誰准你動我的女人")
 
         # 信天翁娃娃
         c.js("__go(139, null, 1800)"); c.pump(1.6); c.shot("09_獲得信天翁娃娃")
@@ -233,14 +235,14 @@ def main() -> int:
         c.js("document.querySelector('#itemPopup').click()"); c.pump(0.6); c.shot("09c_右上角娃娃圖示")
 
         # 親吻 CG
-        c.js("__mentaiko.jump(219)"); c.pump(3.0); c.shot("10a_親吻CG_浮現中")
+        c.js("__mentaiko.jump(__mentaiko.marks.kiss)"); c.pump(3.0); c.shot("10a_親吻CG_浮現中")
         c.pump(2.6); c.js("__ready() || __mentaiko.tap()"); c.pump(0.5); c.shot("10_親吻CG")
-        c.js("__go(221, null, 2500)"); c.pump(1.0); c.shot("10b_親吻CG_飄雪")
-        c.js("__go(223, null, 2200)"); c.pump(0.4); c.shot("10c_下雪後回到立繪")
+        c.js("__go(__at('雪花緩緩飄落'), null, 2500)"); c.pump(1.0); c.shot("10b_親吻CG_飄雪")
+        c.js("__go(__at('下雪了', 1), null, 2200)"); c.pump(0.4); c.shot("10c_下雪後回到立繪")
 
         # 結局
         for score, name in [(15, "11_一般結局_15分"), (20, "12_真愛結局_20分"), (11, "13_結局_11分")]:
-            c.js(f"__mentaiko.jump(228, {score})")
+            c.js(f"__mentaiko.jump(__mentaiko.marks.end, {score})")
             print("  ", c.js("__waitEnd()"))
             c.pump(0.3)
             c.shot(name)
