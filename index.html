@@ -67,6 +67,7 @@
       <button type="button" data-act="auto">自動</button>
       <button type="button" data-act="log">記錄</button>
       <button type="button" data-act="mute">靜音</button>
+      <button type="button" data-act="askTitle">主畫面</button>
     </div>
   </div>
 
@@ -104,6 +105,18 @@
       <button type="button" class="btn ghost" data-act="album">回憶相簿</button>
     </div>
     <div class="loading"></div>
+  </div>
+
+  <!-- 回到主畫面：確認 -->
+  <div id="confirm" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="confirm-box">
+      <div class="confirm-title" id="confirmTitle">回到主畫面？</div>
+      <div class="confirm-text">進度已自動存檔，之後按「繼續」<br>就能從這裡接著玩。</div>
+      <div class="confirm-btns">
+        <button type="button" class="btn ghost" data-act="cancelTitle">取消</button>
+        <button type="button" class="btn" data-act="toTitle">回到主畫面</button>
+      </div>
+    </div>
   </div>
 
   <!-- 章節選擇 -->

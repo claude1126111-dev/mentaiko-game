@@ -52,7 +52,7 @@
     hud: $('#hud'), meter: $('.meter'), bar: $('.meter .bar i'), num: $('.meter .num'),
     card: $('#chapterCard'), flash: $('#flash'), fade: $('#fade'), floaters: $('#floaters'),
     item: $('#itemPopup'), log: $('#log'), logList: $('.log-list'),
-    title: $('#title'), loading: $('#title .loading'), chapters: $('#chapters'), chapterList: $('.chapter-list'), album: $('#album'), albumGrid: $('.album-grid'), albumView: $('.album-view'),
+    confirm: $('#confirm'), title: $('#title'), loading: $('#title .loading'), chapters: $('#chapters'), chapterList: $('.chapter-list'), album: $('#album'), albumGrid: $('.album-grid'), albumView: $('.album-view'),
     debug: $('#debug'),
   };
   const btn = act => $(`[data-act="${act}"]`);
@@ -1644,7 +1644,7 @@
 
   // ============================================================ 輸入
   function onTap(e) {
-    if (e.target.closest('button, #log, #album, #chapters, #title, #itemPopup, #choices, #debug')) return;
+    if (e.target.closest('button, #log, #album, #chapters, #title, #itemPopup, #choices, #debug, #confirm')) return;
     if (cardSkip) { cardSkip(); return; }
     if (modalOpen) return;
     Sound.init();
@@ -1675,7 +1675,22 @@
         case 'closeLog': el.log.classList.remove('on'); modalOpen = false; break;
         case 'mute': Sound.setMuted(!Sound.muted); renderHud(); break;
         case 'restart': newGame(); break;
-        case 'toTitle': showTitle(); break;
+        case 'askTitle':                    // 遊戲中：先確認，暫停自動播放
+          clearTimeout(autoTimer);
+          el.confirm.dataset.prevModal = modalOpen ? '1' : '';
+          modalOpen = true;
+          el.confirm.classList.add('on');
+          break;
+        case 'cancelTitle':
+          el.confirm.classList.remove('on');
+          modalOpen = !!el.confirm.dataset.prevModal;
+          if (autoMode && waiter && !typing && !modalOpen) scheduleAuto(el.text.textContent.length);
+          break;
+        case 'toTitle':
+          el.confirm.classList.remove('on');
+          el.log.classList.remove('on');
+          showTitle();
+          break;
       }
     }, true);
     el.albumView.addEventListener('click', () => el.albumView.classList.remove('on'));
