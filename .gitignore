@@ -1,0 +1,9 @@
+# 原始素材（體積大，遊戲不需要；切圖工具 tools/prepare_assets.py 才會用到）
+assets/src/
+# 測試截圖與預覽圖
+screenshots/
+tools/preview.png
+# 本機設定、快取
+.claude/
+__pycache__/
+*.pyc

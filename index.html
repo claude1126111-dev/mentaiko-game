@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#140f1e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+<title>聖誕市集的明太子之戀</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <!-- 背景（兩層交叉淡入） -->
+  <div id="bgLayer"><img class="bg-img" alt=""><img class="bg-img" alt=""></div>
+
+  <!-- CG：模糊背景＋光暈＋去背 CG -->
+  <div id="cgLayer" aria-hidden="true">
+    <img class="cg-back" src="assets/bg/tree.webp" alt="">
+    <div class="cg-wrap">
+      <div class="cg-glow"></div>
+      <img class="cg-img" alt="">
+      <div class="cg-frame"></div>
+      <div class="stamp"><span>真愛<br>結局</span></div>
+    </div>
+  </div>
+
+  <canvas id="speedLines"></canvas>
+  <div id="stage"></div>
+  <canvas id="snow"></canvas>
+  <canvas id="sparkles"></canvas>
+  <div id="pinkGlow"></div>
+  <div id="dim"></div>
+
+  <div id="caption"></div>
+
+  <!-- 對話框 -->
+  <div id="dialog">
+    <div class="namebox"></div>
+    <div class="text"></div>
+    <div class="next">▼</div>
+    <div class="end-panel">
+      <div class="end-score"></div>
+      <div class="end-btns">
+        <button type="button" class="btn" data-act="restart">重新開始</button>
+        <button type="button" class="btn ghost" data-act="toTitle">回到標題</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 選項 -->
+  <div id="choices">
+    <div class="q"></div>
+    <div class="opts"></div>
+  </div>
+
+  <!-- 右上角 -->
+  <div id="hud">
+    <div class="meter" title="玲玲好感度">
+      <span class="heart">♥</span>
+      <div class="bar"><i></i></div>
+      <b class="num">0</b>
+      <img class="doll" src="assets/items/albatross.png" alt="信天翁娃娃">
+    </div>
+    <div class="hud-btns">
+      <button type="button" data-act="auto">自動</button>
+      <button type="button" data-act="log">記錄</button>
+      <button type="button" data-act="mute">靜音</button>
+    </div>
+  </div>
+
+  <div id="chapterCard"><div class="no"></div><div class="name"></div></div>
+
+  <div id="flash"></div>
+  <div id="fade"></div>
+  <div id="floaters"></div>
+
+  <!-- 道具 -->
+  <div id="itemPopup">
+    <div class="burst"></div>
+    <img class="item" src="assets/items/albatross.png" alt="信天翁娃娃">
+    <div class="tag">明太子</div>
+    <div class="label">獲得道具：信天翁娃娃</div>
+    <div class="hint">點一下收起</div>
+  </div>
+
+  <!-- 記錄 -->
+  <div id="log">
+    <div class="log-head"><span>對話記錄</span><button type="button" data-act="closeLog">關閉</button></div>
+    <div class="log-list scrollable"></div>
+  </div>
+
+  <!-- 標題 -->
+  <div id="title">
+    <div class="title-text">
+      <div class="sub">A Christmas Market Love Story</div>
+      <h1>聖誕市集的<br>明太子之戀</h1>
+    </div>
+    <div class="title-btns">
+      <button type="button" class="btn" data-act="start">開始遊戲</button>
+      <button type="button" class="btn" data-act="continue">繼續</button>
+      <button type="button" class="btn ghost" data-act="chapters">章節選擇</button>
+      <button type="button" class="btn ghost" data-act="album">回憶相簿</button>
+    </div>
+    <div class="loading"></div>
+  </div>
+
+  <!-- 章節選擇 -->
+  <div id="chapters">
+    <div class="album-head"><span>章節選擇</span><button type="button" data-act="closeChapters">關閉</button></div>
+    <div class="chapter-list scrollable"></div>
+    <div class="chapter-note">玩過的章節才會解鎖；從章節開始時，好感度會沿用你上次玩到該章時的選擇。</div>
+  </div>
+
+  <!-- 回憶相簿 -->
+  <div id="album">
+    <div class="album-head"><span>回憶相簿</span><button type="button" data-act="closeAlbum">關閉</button></div>
+    <div class="album-grid"></div>
+    <div class="album-view"><img alt=""></div>
+  </div>
+</div>
+
+<div id="debug"></div>
+
+<script src="story.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
