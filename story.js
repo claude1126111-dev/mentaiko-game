@@ -482,7 +482,7 @@ window.STORY = {
    "who": "lingling",
    "name": "鄺玲玲",
    "expr": "surprised",
-   "text": "……你竟然願意分出明太子。",
+   "text": "……你自己不吃嗎？",
    "inner": false,
    "ln": 128
   },
