@@ -91,7 +91,7 @@
     Object.values(BG).forEach(b => list.push(b.src));
     Object.entries(SPRITE).forEach(([who, c]) => c.exprs.forEach(e => list.push(spriteSrc(who, e))));
     Object.values(CGS).forEach(c => list.push(c.src));
-    list.push('assets/items/albatross.png');
+    list.push('assets/items/albatross.png?v=2');
     let done = 0;
     await Promise.all(list.map(src => loadImage(src).then(img => {
       done++;

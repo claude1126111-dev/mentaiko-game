@@ -293,11 +293,19 @@ def process_cg(src_name: str, out_name: str) -> Path:
 
 def process_item() -> Path:
     im, how = cutout(Image.open(SRC / "item_albatross.png"))
-    bbox = im.getchannel("A").point(lambda v: 255 if v > 8 else 0).getbbox()
+    # 去掉去背殘留的淡雜點（否則外框會被拉寬、娃娃看起來偏一邊）
+    arr = np.array(im)
+    arr[arr[:, :, 3] < 24] = 0
+    im = Image.fromarray(arr)
+    bbox = im.getchannel("A").getbbox()
     im = im.crop(bbox)
-    side = int(max(im.size) * 1.06)
+    # 以「視覺重心」（alpha 加權）水平置中：尾巴翹在右邊，用外框置中身體會偏左
+    a = np.array(im.getchannel("A"), dtype=float)
+    cx = (a.sum(0) * np.arange(im.width)).sum() / a.sum()
+    half_w = max(cx, im.width - cx)
+    side = int(max(2 * half_w, im.height) * 1.06)
     sq = Image.new("RGBA", (side, side), (0, 0, 0, 0))
-    sq.paste(im, ((side - im.width) // 2, (side - im.height) // 2))
+    sq.paste(im, (round(side / 2 - cx), (side - im.height) // 2))
     sq = sq.resize((ITEM_W, ITEM_W), Image.LANCZOS)
     p = OUT / "items" / "albatross.png"
     p.parent.mkdir(parents=True, exist_ok=True)
