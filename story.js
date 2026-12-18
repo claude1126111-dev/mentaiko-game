@@ -157,7 +157,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "cold",
    "text": "不用。",
    "inner": false,
@@ -227,7 +227,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "cold",
    "text": "你一個人？",
    "inner": false,
@@ -245,7 +245,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "cold",
    "text": "你吃了六盤。",
    "inner": false,
@@ -263,7 +263,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "cold",
    "text": "我吃四盤就飽了。你比我還能吃。",
    "inner": false,
@@ -281,7 +281,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "肚子都凸出來了，是懷上我的孩子了嗎？",
    "inner": false,
@@ -328,7 +328,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "明太子寶寶。好，我記住了。",
    "inner": false,
@@ -350,7 +350,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "……負責就負責。",
    "inner": false,
@@ -381,7 +381,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "cold",
    "text": "你們很閒？",
    "inner": false,
@@ -408,7 +408,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "對你不會。",
    "inner": false,
@@ -426,9 +426,9 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": null,
-   "text": "我叫鄺玲玲。可以坐這裡嗎？",
+   "text": "我叫玲玲。可以坐這裡嗎？",
    "inner": false,
    "ln": 117
   },
@@ -480,7 +480,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "surprised",
    "text": "……你自己不吃嗎？",
    "inner": false,
@@ -511,7 +511,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "這盤是你想吃的吧。",
    "inner": false,
@@ -533,7 +533,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": null,
    "text": "你最喜歡吃什麼？",
    "inner": false,
@@ -551,7 +551,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "surprised",
    "text": "……我也是。",
    "inner": false,
@@ -569,7 +569,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": null,
    "text": "明太子法國麵包。",
    "inner": false,
@@ -587,7 +587,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": null,
    "text": "明太子烤飯糰。",
    "inner": false,
@@ -605,7 +605,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "明太子起司烤年糕。",
    "inner": false,
@@ -641,7 +641,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "surprised",
    "text": "水煮蛋？不是煎蛋？",
    "inner": false,
@@ -668,7 +668,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "……你講到吃的時候，眼睛會發光。",
    "inner": false,
@@ -686,7 +686,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "有。很好看。",
    "inner": false,
@@ -715,7 +715,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "……我很少笑。大家都說我很冷。",
    "inner": false,
@@ -733,7 +733,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "說好了。",
    "inner": false,
@@ -746,7 +746,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "surprised",
    "text": "明天早上？",
    "inner": false,
@@ -764,7 +764,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "我等你的下次。",
    "inner": false,
@@ -847,7 +847,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "……你真的很可愛。",
    "inner": false,
@@ -865,7 +865,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "語柔。",
    "inner": false,
@@ -883,7 +883,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "附近廣場有聖誕市集，聽說有一棵很大的聖誕樹。",
    "inner": false,
@@ -892,7 +892,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "……要不要跟我一起去？",
    "inner": false,
@@ -930,7 +930,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "surprised",
    "text": "這麼快就答應？",
    "inner": false,
@@ -952,7 +952,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": null,
    "text": "有烤香腸、熱紅酒、烤棉花糖，還有一攤明太子烤飯糰。",
    "inner": false,
@@ -970,7 +970,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "……果然。",
    "inner": false,
@@ -1064,7 +1064,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "嘴角沾到了。",
    "inner": false,
@@ -1095,7 +1095,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "你自己還沒喝，就先想到我。",
    "inner": false,
@@ -1126,7 +1126,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": null,
    "text": "語柔。",
    "inner": false,
@@ -1156,7 +1156,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "……人太多了，怕你走丟。",
    "inner": false,
@@ -1185,7 +1185,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "嗯。不放。",
    "inner": false,
@@ -1207,7 +1207,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "你耳朵好紅。",
    "inner": false,
@@ -1268,7 +1268,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": null,
    "text": "老闆，這個我要。",
    "inner": false,
@@ -1286,7 +1286,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "送你。你看它的眼神，跟看明太子的時候一模一樣。",
    "inner": false,
@@ -1324,7 +1324,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "……有點羨慕它。",
    "inner": false,
@@ -1346,7 +1346,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "一隻叫明太子的信天翁。",
    "inner": false,
@@ -1367,7 +1367,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "我也會記得今天。",
    "inner": false,
@@ -1380,7 +1380,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": null,
    "text": "再往前走一點，就是聖誕樹了。",
    "inner": false,
@@ -1432,7 +1432,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "語柔，我有話想跟你說。",
    "inner": false,
@@ -1441,7 +1441,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "今天在餐廳看到你的時候，我就……",
    "inner": false,
@@ -1601,7 +1601,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "fierce",
    "text": "手，拿開。",
    "inner": false,
@@ -1660,7 +1660,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "fierce",
    "text": "誰准你動我的女人。",
    "inner": false,
@@ -1763,7 +1763,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "語柔，你還好嗎？有沒有受傷？",
    "inner": false,
@@ -1781,7 +1781,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "……柔道社。練了八年。",
    "inner": false,
@@ -1815,7 +1815,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": null,
    "text": "剛才的話，被打斷了。",
    "inner": false,
@@ -1824,7 +1824,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "我重新說一次。",
    "inner": false,
@@ -1842,7 +1842,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "我以前覺得，吃飯只是為了活下去。",
    "inner": false,
@@ -1851,7 +1851,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "可是今天看你吃東西的樣子，我第一次覺得，原來一頓飯可以這麼幸福。",
    "inner": false,
@@ -1860,7 +1860,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "我對所有人都很冷，因為我一直不知道，要把笑容留給誰。",
    "inner": false,
@@ -1869,7 +1869,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "現在我知道了。",
    "inner": false,
@@ -1878,7 +1878,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "語柔，我想把以後的每一個早晨都給你。",
    "inner": false,
@@ -1887,7 +1887,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "每天早上幫你做滿福堡，夾一顆剛剛好的醣心水煮蛋，淋上滿滿的明太子醬。",
    "inner": false,
@@ -1896,7 +1896,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "你負責吃得很開心，我負責看著你笑。一輩子都這樣。",
    "inner": false,
@@ -1905,7 +1905,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "gentle",
    "text": "我喜歡你。跟我在一起，好嗎？",
    "inner": false,
@@ -1943,7 +1943,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "……謝謝你。",
    "inner": false,
@@ -1965,7 +1965,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "surprised",
    "text": "早就？",
    "inner": false,
@@ -1983,7 +1983,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "……那句話，我在心裡練習了很久。",
    "inner": false,
@@ -2053,7 +2053,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "嗯。今年的第一場雪。",
    "inner": false,
@@ -2089,7 +2089,7 @@ window.STORY = {
   {
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "滿福堡、水煮蛋、明太子醬。我記住了。",
    "inner": false,
@@ -2106,7 +2106,7 @@ window.STORY = {
    "trueLove": true,
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "shy",
    "text": "其實……在餐廳看到你的第一眼，我就決定了。",
    "inner": false,
@@ -2118,7 +2118,7 @@ window.STORY = {
    "trueLove": false,
    "t": "say",
    "who": "lingling",
-   "name": "鄺玲玲",
+   "name": "玲玲",
    "expr": "smile",
    "text": "明年聖誕節，我們再來這棵樹下。",
    "inner": false,
@@ -2182,7 +2182,7 @@ window.STORY = {
  "scoreMin": 11,
  "names": {
   "yurou": "語柔",
-  "lingling": "鄺玲玲",
+  "lingling": "玲玲",
   "villain": "噁女亘"
  },
  "defaultExpr": {

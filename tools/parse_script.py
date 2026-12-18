@@ -39,7 +39,7 @@ EXPECTED_MIN = 11
 
 CHARACTERS = {
     "語柔": "yurou",
-    "鄺玲玲": "lingling",
+    "玲玲": "lingling",
     "噁女亘": "villain",
 }
 NPCS = {"服務生", "廣播", "攤販老闆", "路人"}
